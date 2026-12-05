@@ -1159,11 +1159,6 @@ hash = "e9f37eb4b771b2eaf99452bfd94c1b202f2a2bc057d41bde404eea02ac76a8c4"
 metafile = true
 
 [[files]]
-file = "mods/tacz-1.21.1.pw.toml"
-hash = "71944dea59c3df21fd71d4ea2d75d3e34ab159c2c39f047269e14b203416afb5"
-metafile = true
-
-[[files]]
 file = "mods/tc-wireless-redstone.pw.toml"
 hash = "b2de3ee3a0f1d8c5392b0b35ac197b2870c4809b76d074b8e7b3192394bf53c4"
 metafile = true
@@ -1181,6 +1176,11 @@ metafile = true
 [[files]]
 file = "mods/tesseract.pw.toml"
 hash = "d98654cc5c06fb035f3abef15fa1cf7008366c4c9aaeca473f38b129d6d77cf6"
+metafile = true
+
+[[files]]
+file = "mods/timeless-and-classics-zero.pw.toml"
+hash = "baf4f5ed4105657012392ba79ec683543f7f08761d65edb7f2fe0085537b8df5"
 metafile = true
 
 [[files]]
