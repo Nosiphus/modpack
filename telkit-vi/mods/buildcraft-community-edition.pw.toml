@@ -1,13 +1,13 @@
 name = "BuildCraft Community Edition"
-filename = "BuildCraft-Community-Edition-8.0.30+1.21.1+neoforge.jar"
+filename = "BuildCraft-Community-Edition-8.0.32+1.21.1+neoforge.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/z3Aj5eOl/versions/GxIoai6e/BuildCraft-Community-Edition-8.0.30%2B1.21.1%2Bneoforge.jar"
+url = "https://cdn.modrinth.com/data/z3Aj5eOl/versions/Op5cwTmI/BuildCraft-Community-Edition-8.0.32%2B1.21.1%2Bneoforge.jar"
 hash-format = "sha512"
-hash = "d594b1af65e2496c993e8f16c31d723e412cd214f39c0138ae862916167b2f511decc8f401fc4bf608032578b598553dbbda261f67f90e6d2ca5de3ade0dd772"
+hash = "a54faf968f949fd5d44ae5f9d4675b67d2162442914c98702a4c0c48d6e0647d21e17d440456c463b8470879c554c9602226ebb83251ebf93cd51f3355ae6c6f"
 
 [update]
 [update.modrinth]
 mod-id = "z3Aj5eOl"
-version = "GxIoai6e"
+version = "Op5cwTmI"
