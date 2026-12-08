@@ -1,13 +1,13 @@
 name = "Had Enough Items"
-filename = "HadEnoughItems_1.12.2-4.37.3.jar"
+filename = "HadEnoughItems_1.12.2-4.38.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/2iXFLwYO/versions/T4sU7pzK/HadEnoughItems_1.12.2-4.37.3.jar"
+url = "https://cdn.modrinth.com/data/2iXFLwYO/versions/8ds96Dv8/HadEnoughItems_1.12.2-4.38.1.jar"
 hash-format = "sha512"
-hash = "5e574041118b7b74cde024cfebbb72b25cf1475556e9f4a23b1cec1701a7346afd38e41bd88871d476d2ec11ac877f3e98a6091f964206c6b4b5a4d8c29c325b"
+hash = "e5066d1db8705ec75fa8392706debcee96d3668ece09818506834bba052e674ca6b691416a4982dc848adc8eaeadff95c179fad572968344ec9f007e4a6361c6"
 
 [update]
 [update.modrinth]
 mod-id = "2iXFLwYO"
-version = "T4sU7pzK"
+version = "8ds96Dv8"

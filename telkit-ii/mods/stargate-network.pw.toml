@@ -1,13 +1,13 @@
 name = "Stargate Network"
-filename = "SGCraft-2.0.5.jar"
+filename = "SGCraft-2.3.1-Forge-1.12.2.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "b4ad825a66379bd8331e3c4e7b6466728e9beec1"
+hash = "f7bbeeb856d07515da3b2590e4e1e4e770e928cb"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 3044648
+file-id = 9676335
 project-id = 289115

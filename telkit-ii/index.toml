@@ -93,7 +93,7 @@ hash = "6dfe1a1fa3c8bea225b68ea388db57cbce7f373766479e195b8b89104432c6d7"
 
 [[files]]
 file = "config/fancymenu/customization/Telkit II.txt"
-hash = "dabd62460f7c70809b0a46a010c98fd2ba6bb41e33a8f9753696439c0a682735"
+hash = "32256fa7d0ba2f63a3fec522bd0aa9562d7085209a7fad8b30a068395ca7e735"
 
 [[files]]
 file = "config/fancymenu/images/nosiphus.png"
@@ -402,7 +402,7 @@ metafile = true
 
 [[files]]
 file = "mods/had-enough-items.pw.toml"
-hash = "ebe143d1914038226c7b964ff1dc3a5958fed8528b289b16b3f345bbe7e8cfc7"
+hash = "d15bd8c7fc6bc77bbdfe76f76cb81558243f28bc29e276e44909a5fd7c3ab8af"
 metafile = true
 
 [[files]]
@@ -502,7 +502,7 @@ metafile = true
 
 [[files]]
 file = "mods/mixin-booter.pw.toml"
-hash = "5484d462b4a0a9c2d1fe8a9b68ea83bdee8a04e8b837fbae628187b4a123afac"
+hash = "94f779a6de6f291d3371a301aff140bcca2b71ecfe8850f04306edcb044db637"
 metafile = true
 
 [[files]]
@@ -792,7 +792,7 @@ metafile = true
 
 [[files]]
 file = "mods/stargate-network.pw.toml"
-hash = "5eb4ceb8627e9a020eaa9ad51826240f81d198b8b1c0fe1895604b5a48035a01"
+hash = "2c8b9c9b39636f4c4c708213d3435ce5312a2c2c3a003c31dd0eaa14c4722531"
 metafile = true
 
 [[files]]
