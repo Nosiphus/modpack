@@ -1,13 +1,13 @@
 name = "WTHIT"
-filename = "wthit-1.19.2-forge-5.36.2.jar"
+filename = "wthit-1.19.2-forge-5.37.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/6AQIaxuO/versions/FuMynGus/wthit-1.19.2-forge-5.36.2.jar"
+url = "https://cdn.modrinth.com/data/6AQIaxuO/versions/Swa76hoj/wthit-1.19.2-forge-5.37.0.jar"
 hash-format = "sha512"
-hash = "ad8de345a8560b48c1cdad3af08ac8097d691d520f43a20b008f248683c3cd39266143625aa3b22ba66b715ace866bfca2c6e2645bc80a68c4d22fb580badf0d"
+hash = "af8126dc1a5874e70a0315e99abd8bf8cb7765b29e3e3a8563ef9c6ed4c542b2d0ddbd9d01da5361abb0cb0872145826bb1c0e05cce4eebc8e17356e109e7c5a"
 
 [update]
 [update.modrinth]
 mod-id = "6AQIaxuO"
-version = "FuMynGus"
+version = "Swa76hoj"

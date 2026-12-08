@@ -1,12 +1,12 @@
 name = "Telkit IV"
 author = "Nosiphus"
-version = "2026.11.09"
+version = "2026.12.08"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "ab535f6f26f81b742aa02ced7179573db458cfd01e17f1055db58f0da3a6103e"
+hash = "2b663c4d6f49e9b20e745a2eb89b7ed62966f79fe2370f9dec9bef4f2727afa4"
 
 [versions]
 forge = "43.5.2"

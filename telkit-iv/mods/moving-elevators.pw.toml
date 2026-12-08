@@ -1,13 +1,13 @@
 name = "Moving Elevators"
-filename = "movingelevators-1.4.12-forge-mc1.19.2.jar"
+filename = "movingelevators-1.4.13-forge-mc1.19.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/9KZOe6HD/versions/zYy3Ft3N/movingelevators-1.4.12-forge-mc1.19.2.jar"
+url = "https://cdn.modrinth.com/data/9KZOe6HD/versions/tN6DdSne/movingelevators-1.4.13-forge-mc1.19.2.jar"
 hash-format = "sha512"
-hash = "d8b099d9a844c2975b7264e6dcd13f2a4951944f8278bb334160646e452493a9286420559571215ac9a5a504a66cbf850262c5f9ecff316599e956dfebc019bf"
+hash = "e7314aaedc5fed05db73da222907f0e31bdffb8d3e786dcd223507389b6b758781b59bb85c2f72499cb99026f1157dbc1ca20b06582f018e7dfa34e2e0d18f8f"
 
 [update]
 [update.modrinth]
 mod-id = "9KZOe6HD"
-version = "zYy3Ft3N"
+version = "tN6DdSne"

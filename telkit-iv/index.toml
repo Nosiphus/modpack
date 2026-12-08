@@ -54,7 +54,7 @@ hash = "9f0ada5a7f0193d2d717d1c1736f545f5235c2597213731493b97488617ebbf2"
 
 [[files]]
 file = "config/fancymenu/customization/Telkit IV.txt"
-hash = "b00818cf8a372d32f531af8a401261f7d0eda9690fe941f8b6a83d30191d316a"
+hash = "4ae4d5af25c3567f7c301bdd80303b0b9566946018b54eaf5a224da05e07a858"
 
 [[files]]
 file = "config/fancymenu/images/nosiphus.png"
@@ -480,7 +480,7 @@ metafile = true
 
 [[files]]
 file = "mods/euphoria-patches.pw.toml"
-hash = "ca2ded2f5fb9f51a87284e6309d3d50d70123cfe030a715e583c19dc8a5960d3"
+hash = "7ef9e7775256229af92d89b85930904606c828b3169b228633c96092c07cc7b8"
 metafile = true
 
 [[files]]
@@ -570,7 +570,7 @@ metafile = true
 
 [[files]]
 file = "mods/jei.pw.toml"
-hash = "f0515fc514ec7f4adbc48a1d10b688380181b49e68414245a41b5ec2379f757b"
+hash = "a7d635b9e2ba5870381701eb0e0719bd4a3acb83540950e982af05786030c42d"
 metafile = true
 
 [[files]]
@@ -740,7 +740,7 @@ metafile = true
 
 [[files]]
 file = "mods/moving-elevators.pw.toml"
-hash = "18d8eaafb961156a38fac12cb4eb168b46dc8f3ef76770f9dabd006b6308d7fd"
+hash = "f6b358a7f066c13fa684beb0d96080afd9758e12d95b9cf811d5f0e0e72f6903"
 metafile = true
 
 [[files]]
@@ -770,12 +770,12 @@ metafile = true
 
 [[files]]
 file = "mods/no-chat-reports.pw.toml"
-hash = "9055b4a92e2ea4ad8661c226f549040eb48ae535070942a3a95b019c08ca70f6"
+hash = "df353566113e870bedae6a3ba74b2e98faf38eea0c59588592adf6ccf4c92375"
 metafile = true
 
 [[files]]
 file = "mods/no-chat-restrictions.pw.toml"
-hash = "150910302b054e035533d4d7be8a1914267ceec24a82853b69b2cd3aa5a866c1"
+hash = "008ccb4a1c3527c5f285a383d47f87ea7a5ea0db67a34ebe0289a115655f667c"
 metafile = true
 
 [[files]]
@@ -1015,7 +1015,7 @@ metafile = true
 
 [[files]]
 file = "mods/supermartijn642s-core-lib.pw.toml"
-hash = "ae1ef606e07234e1b1c2bf9e4a613b5f1d6cf70877b243442dcc46f03e745be8"
+hash = "a96e16ac04be3ea5d95be646f90649cd20a6d37210a3e84e4ac85ed237bd9373"
 metafile = true
 
 [[files]]
@@ -1125,7 +1125,7 @@ metafile = true
 
 [[files]]
 file = "mods/wthit.pw.toml"
-hash = "c3080fa0d8b7c0190f63262a20da5403315ec78b23edb7cbd8487967b6e8b8f9"
+hash = "d0b83528a53d27210d4d53693d188bb4131c1f9c118c568d618c171b56c2990a"
 metafile = true
 
 [[files]]
@@ -1144,10 +1144,10 @@ hash = "011207ebcc93651ca50c4844336d078d9466b99f6ca39b7a130b47aad66b3a7a"
 metafile = true
 
 [[files]]
-file = "shaderpacks/ComplementaryUnbound_r5.9.3 + EuphoriaPatches_1.10.5.txt"
+file = "shaderpacks/ComplementaryUnbound_r5.10.1 + EuphoriaPatches_1.11.6.txt"
 hash = "27a8ef366bf779492a686ab333b703c0a0bac290c4d1028e4443bcf3b105738c"
 
 [[files]]
 file = "shaderpacks/complementary-unbound.pw.toml"
-hash = "1a3d3663c44dc21e227c39c42ea9b5e3c4f3b2e3b5272ed55b45da9e247a46d7"
+hash = "9367acc0c715d432bc3b99329cddf1f576046b4787679e5c9fcad99614585c5c"
 metafile = true
