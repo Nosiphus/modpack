@@ -1,13 +1,13 @@
 name = "Clockwork"
-filename = "clockwork-0.5.7.1.jar"
+filename = "clockwork-0.5.7.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/84USeAvk/versions/PPCx7dxb/clockwork-0.5.7.1.jar"
+url = "https://cdn.modrinth.com/data/84USeAvk/versions/59xsEihl/clockwork-0.5.7.2.jar"
 hash-format = "sha512"
-hash = "edd63d431ada3bb8cacdd835169034e0caab7fdb2e3a466404ea354becb108d6083ae1e8d8cf130f9dc7a54d567a5347d8af5e22b3e63f1a467188adfe14e705"
+hash = "0a62b74f0db94b0c45ff2baa52d30074d1b0d8df2cb308efc110d2b50aa00bebe7c4b7bf17eabec6759f68afd5aa1fba1c92f1f43f0b3a30db3fd08c5cb0e8b4"
 
 [update]
 [update.modrinth]
 mod-id = "84USeAvk"
-version = "PPCx7dxb"
+version = "59xsEihl"

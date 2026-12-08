@@ -1,13 +1,13 @@
 name = "Numina"
-filename = "Numina-Forge-1.20.1-2.3.13.jar"
+filename = "Numina-1.20.1-3.0.4.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "937a5ffe9e1f89eb7c62c2ff716bc5fbeeddbbc4"
+hash = "47fcec6816f40d38016882ba4fba2ad0277fc893"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 5303699
+file-id = 9976036
 project-id = 235440

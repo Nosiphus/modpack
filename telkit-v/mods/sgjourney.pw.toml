@@ -1,13 +1,13 @@
 name = "Stargate Journey"
-filename = "Stargate.Journey-1.20.1-0.6.54.jar"
+filename = "sgjourney-1.20.1-0.6.55.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/qlc8dxM6/versions/lhR8mlfH/Stargate.Journey-1.20.1-0.6.54.jar"
+url = "https://cdn.modrinth.com/data/qlc8dxM6/versions/E0AOHdkS/sgjourney-1.20.1-0.6.55.jar"
 hash-format = "sha512"
-hash = "7d65f98e3db9bb0bfbb607256ee57d4ab89edf9bc624b22c8971698eeacb445cb93abc9388038a62992dfb54b3f248d8d8cef6520c7bb394a43146aa07d81514"
+hash = "42c79fd42578bf9cd13d1b5517523fe46190efbd1787d72e2d2d3ac3c8606f1299e63af1f97edd1f16d964306f080d903d4acd647432fb94fdacbd8d57ab8479"
 
 [update]
 [update.modrinth]
 mod-id = "qlc8dxM6"
-version = "lhR8mlfH"
+version = "E0AOHdkS"
