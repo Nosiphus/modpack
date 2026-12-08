@@ -1,13 +1,13 @@
 name = "CodeChickenCore Unofficial 1.7.10"
-filename = "CodeChickenCore-1.5.0.jar"
+filename = "CodeChickenCore-1.5.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/qMOdaUOs/versions/THK8KjVK/CodeChickenCore-1.5.0.jar"
+url = "https://cdn.modrinth.com/data/qMOdaUOs/versions/VO8sncdi/CodeChickenCore-1.5.2.jar"
 hash-format = "sha512"
-hash = "fd274fea79a708673952ddb455f7cce4de4ce416e30253b47beef2abe54db63dcc398d406253bd69d57e87f2156b63a31dc7b218c33d85b1163e2d1b27ed9603"
+hash = "efb58e1d766492f2131e91a60f7690509175b0e7d2415bc5c024c8e6a1554ff6471d2a1a1c9e5cacd0a50e6c58a0adf68da64892f067b11dbd63e35b40b9aa51"
 
 [update]
 [update.modrinth]
 mod-id = "qMOdaUOs"
-version = "THK8KjVK"
+version = "VO8sncdi"
