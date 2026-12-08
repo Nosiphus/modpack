@@ -1,12 +1,12 @@
 name = "Telkit VI"
 author = "Nosiphus"
-version = "2026.12.05"
+version = "2026.12.08"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "8dc8c7f7b01616077be23415e2548c10264e2afaa8eb52b1d23673465d3d0062"
+hash = "8ad2e0940f120d19e27697efb6fbce6bf3709e2034c945332d446a8a3a16ca48"
 
 [versions]
 minecraft = "1.21.1"

@@ -1,13 +1,13 @@
 name = "HammerLib"
-filename = "HammerLib-1.21.1-21.1.33.jar"
+filename = "HammerLib-1.21.1-21.1.36.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/PlkSuVtM/versions/PYbBThCH/HammerLib-1.21.1-21.1.33.jar"
+url = "https://cdn.modrinth.com/data/PlkSuVtM/versions/fig8T1SN/HammerLib-1.21.1-21.1.36.jar"
 hash-format = "sha512"
-hash = "94dfbfdfd01f48d148937af4681e1dc68745ae4a5a479b46e77822e1a9e543102dca507eddbef4855c4f3f65ecbb9c448dbcbdce9fc086b07ee65a9aa9950c43"
+hash = "837c324a2c8d7633b25632490f34731f4572730dfa18ca0684d5b542c3f7993e7f551c2d5b8737354947fd701cff17b697cffecaaa35d94c851fbc5b3a683a04"
 
 [update]
 [update.modrinth]
 mod-id = "PlkSuVtM"
-version = "PYbBThCH"
+version = "fig8T1SN"

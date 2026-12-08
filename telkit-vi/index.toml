@@ -38,7 +38,7 @@ hash = "5858563a55b6f41825d5c45779d17a2af51ac97fc74bd7d746bfed02e5fcff26"
 
 [[files]]
 file = "config/fancymenu/customization/Telkit VI.txt"
-hash = "19795e3feb9bce27ff4f9b34fd50f2bdd5183e6e0d8ba7589b739ea6f5468e52"
+hash = "a25a282bb276eeb7d9834f0ae839a74948ed3be7564cb7aaa3e26d59c3d169b3"
 
 [[files]]
 file = "config/fancymenu/customization/chat_screen_layout.txt"
@@ -525,12 +525,12 @@ metafile = true
 
 [[files]]
 file = "mods/euphoria-patches.pw.toml"
-hash = "95ae500b2c4b7488f7dc9c87ac15fd7f9fc2d55aa4270400d233fb970d754940"
+hash = "7873d13d8d7c81e238af2ba9e4865ecf0d707f70d2841b35b44dcfdf536bf861"
 metafile = true
 
 [[files]]
 file = "mods/every-compat.pw.toml"
-hash = "31883083979e7bb9439af3bf036ceefafd6c22ed3d98881dada573f7cdde9c98"
+hash = "99857db04ebd4c6fedbff4dede7032163f15ecd355699b3a496018e87bb967c5"
 metafile = true
 
 [[files]]
@@ -560,7 +560,7 @@ metafile = true
 
 [[files]]
 file = "mods/fancymenu.pw.toml"
-hash = "72f26d326ead793f8728f957a7b9976e59a66c4feb26feb6367d822ac50b3670"
+hash = "5b33f133558b601c773c701ee1d2f8b085ddfa63a95a6cb9f272cdf03956e1ac"
 metafile = true
 
 [[files]]
@@ -610,7 +610,7 @@ metafile = true
 
 [[files]]
 file = "mods/ftb-library-forge.pw.toml"
-hash = "1c653566b0cea97e9282c23458a28b7de879e5fd226f5bb3455502adabfc839d"
+hash = "7b6106fe1b2d49a4ef126c49bdc59259734ff6f0c69911aac9c45f6c1c86c4f1"
 metafile = true
 
 [[files]]
@@ -630,7 +630,7 @@ metafile = true
 
 [[files]]
 file = "mods/hammer-lib.pw.toml"
-hash = "f5bd88d44b007cf01d99a7b9cebb2f726eb058ce3689c025f16019ab1ddf32ce"
+hash = "99a6fcc67eb664254970d06fdf3be4a859f6f1de81179ee17662050bcacc4478"
 metafile = true
 
 [[files]]
@@ -700,7 +700,7 @@ metafile = true
 
 [[files]]
 file = "mods/lambdynamiclights.pw.toml"
-hash = "ebf0dae777cc19c354a662dc8144009dff7269b2d05624b4591fcb7de56fc14e"
+hash = "87761c7546a40d43764d7a53253267530b3be88ddc248006e173de1311e26b03"
 metafile = true
 
 [[files]]
@@ -810,7 +810,7 @@ metafile = true
 
 [[files]]
 file = "mods/minecraft-comes-alive-reborn.pw.toml"
-hash = "6983a18453666b55bf4a6f6383a5fd5753b2dafbe1188a052685b0b0f9b9460e"
+hash = "9333ddc3109f8e64d8539a4cfaf0ce8e5fb6f0d43ef166a643f2da1cd4b24d75"
 metafile = true
 
 [[files]]
@@ -840,7 +840,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "4023d2b03e2aa543ea666bfdb12fbaa81d921ce1098f12313fcb7a0b15362acd"
+hash = "bb5f6ca342d78b5ca5a1c1fd0d31f0be6af40c0a9355fd5a75ee275c4b93e1c8"
 metafile = true
 
 [[files]]
@@ -1125,7 +1125,7 @@ metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "e6821991cf8e447f25b405812ab12ae78a6ff1223d3af2cca90826f1b6a8bdaa"
+hash = "667e1ef8207b861b607761b1b67d6e8e26d907c1212aa1933eccaf7b98697d16"
 metafile = true
 
 [[files]]
@@ -1150,7 +1150,7 @@ metafile = true
 
 [[files]]
 file = "mods/supermartijn642s-core-lib.pw.toml"
-hash = "2c858567ef7b8f1f9cb8cb33917571d8027bc83b42e83ae38623a8f3af718e5f"
+hash = "93a4de9315a4bd5f342b66269db83901a24be69371c0a745bb9234726113cb3f"
 metafile = true
 
 [[files]]
@@ -1180,7 +1180,7 @@ metafile = true
 
 [[files]]
 file = "mods/timeless-and-classics-zero.pw.toml"
-hash = "baf4f5ed4105657012392ba79ec683543f7f08761d65edb7f2fe0085537b8df5"
+hash = "ffef989771989c1bbb96b20c26f32d2a388ed16269a8cec984c09151fe1e8229"
 metafile = true
 
 [[files]]
@@ -1255,7 +1255,7 @@ metafile = true
 
 [[files]]
 file = "mods/wthit.pw.toml"
-hash = "995827aa7380f7344b66e7d417b15320502bb39107719faa1a49ec1dfc0962d6"
+hash = "941c4153f51352ffb9fae4acf0a2ab88889f9ec5bb3ee2eb622ba1b4840c3215"
 metafile = true
 
 [[files]]
@@ -1284,7 +1284,7 @@ hash = "8d9082f6733b405c553611213f6210f4306bed4fcfdb5f2de177eb6818f93f8d"
 metafile = true
 
 [[files]]
-file = "shaderpacks/ComplementaryUnbound_r5.10.1 + EuphoriaPatches_1.11.4.txt"
+file = "shaderpacks/ComplementaryUnbound_r5.10.1 + EuphoriaPatches_1.11.6.txt"
 hash = "27a8ef366bf779492a686ab333b703c0a0bac290c4d1028e4443bcf3b105738c"
 
 [[files]]
