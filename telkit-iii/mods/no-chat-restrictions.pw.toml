@@ -1,13 +1,13 @@
 name = "No Chat Restrictions"
-filename = "NoChatRestrictions-Forge-MC1.16.4-v1.0.0.jar"
+filename = "NoChatRestrictions-Forge-MC1.16.4-v1.1.0.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/z440MEwJ/versions/I4IDKJj3/NoChatRestrictions-Forge-MC1.16.4-v1.0.0.jar"
-hash-format = "sha1"
-hash = "a83e491b881d50fb8d97c1930c8d1798961d79f7"
+url = "https://cdn.modrinth.com/data/z440MEwJ/versions/tNyzeQna/NoChatRestrictions-Forge-MC1.16.4-v1.1.0.jar"
+hash-format = "sha512"
+hash = "d90f79034bda75a45412f03ddbd85de6db9dc83681eb990fb543f7a7bc6222d046bcc9bda6786e2de4a26d66e76062d64df367bfb9df82628e17790de13c654c"
 
 [update]
 [update.modrinth]
 mod-id = "z440MEwJ"
-version = "I4IDKJj3"
+version = "tNyzeQna"

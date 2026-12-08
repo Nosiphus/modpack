@@ -230,7 +230,7 @@ hash = "8044e27adf2cb1396551b10f008c7b04d3dab4e4dabeffa43515f07b28ada583"
 
 [[files]]
 file = "config/fancymenu/customization/Telkit III.txt"
-hash = "713e0ff39383b1f25899f9dd16fc09ff4b5375925f4a3564560408bf3726516b"
+hash = "31995230ed12f4c8d6fa98939228c2d7d36d8934535e5ffe83f8ebc31332fe79"
 
 [[files]]
 file = "config/fancymenu/images/nosiphus.png"
@@ -877,7 +877,7 @@ metafile = true
 
 [[files]]
 file = "mods/no-chat-restrictions.pw.toml"
-hash = "660c89cb07fddd99626ce69bd53befb3af4b9a1e450615c233c7a3f53ec429a5"
+hash = "d44fd8e80ebc8a6759914dbde7cd36b3bc79d9f83fc74a58bb1ad39a4e7266f9"
 metafile = true
 
 [[files]]
