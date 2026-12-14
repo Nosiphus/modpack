@@ -1,13 +1,13 @@
 name = "Assembly Line"
-filename = "assemblyline-1.21.1-0.9.0.jar"
+filename = "assemblyline-1.21.1-0.9.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/SoWP7zzK/versions/jxhD2P5G/assemblyline-1.21.1-0.9.0.jar"
+url = "https://cdn.modrinth.com/data/SoWP7zzK/versions/ymeykjVy/assemblyline-1.21.1-0.9.2.jar"
 hash-format = "sha512"
-hash = "e54f8ebe26c541550b9ddac64c60b6d7e17a00fca3845185d1f9a522563120681ae656032e750956789139c95ccf4bb755913d85c18fb8381181c7dbfa5f4a1c"
+hash = "2bee155a4160a5f470a994ffdf015fe48617006513f44d86bde3196097bdb5728957b468765716770d37bb209115638665e14a156f1d93d63517117b3164de88"
 
 [update]
 [update.modrinth]
 mod-id = "SoWP7zzK"
-version = "jxhD2P5G"
+version = "ymeykjVy"
