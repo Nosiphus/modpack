@@ -1,0 +1,13 @@
+name = "Omnixerio Devices Mod"
+filename = "omnixerio-devices-neoforge-0.11.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/YDa5wT4H/versions/JUzcOFCp/omnixerio-devices-neoforge-0.11.0.jar"
+hash-format = "sha512"
+hash = "43e04a1a5f89a6320e3d0a409ad903ae457025d6d84e71d693d89cb5a531fd87535e93ea9163236bd2347db472832a8ebd1f0ab72d315e3c43a1c9ad6343f5d6"
+
+[update]
+[update.modrinth]
+mod-id = "YDa5wT4H"
+version = "JUzcOFCp"
