@@ -38,7 +38,7 @@ hash = "5858563a55b6f41825d5c45779d17a2af51ac97fc74bd7d746bfed02e5fcff26"
 
 [[files]]
 file = "config/fancymenu/customization/Telkit VI.txt"
-hash = "c7e6d7a4d159d1f90802fd22432c27d4902eb86cf51afb08bef6ee84235920d6"
+hash = "062fec2faf6f89b7397f2484b44d98265044c37d1d1d910ae43894cf9b97f7fc"
 
 [[files]]
 file = "config/fancymenu/customization/chat_screen_layout.txt"
@@ -150,12 +150,12 @@ metafile = true
 
 [[files]]
 file = "mods/ambientsounds.pw.toml"
-hash = "b159116b52fcdcbf28f805f7200e7dab8a66e6e9c8f87c0d0f1cc7cb693aed34"
+hash = "eacf1448a13b8df46bcb39e78ad164be69c4b199269255da6df38768bbe48c30"
 metafile = true
 
 [[files]]
 file = "mods/amendments.pw.toml"
-hash = "ccbb234dc2884ceec2d68f5b376b620fa6a761dba6371f0b64efb073bca9f94b"
+hash = "ebbd7930a1ffe2add75dfbec74c1482905362260c59701f9bcc1768c589d9a5a"
 metafile = true
 
 [[files]]
@@ -275,7 +275,7 @@ metafile = true
 
 [[files]]
 file = "mods/buildcraft-community-edition.pw.toml"
-hash = "cc3e587d25d7c1bd332bc2f78fb52361486ef1f3239830b157dc4d92da66dbb4"
+hash = "372857c54e16bd712f1d0b696fd4c8ad22a90e826d06218bc7e16ef213e5eaca"
 metafile = true
 
 [[files]]
@@ -325,7 +325,7 @@ metafile = true
 
 [[files]]
 file = "mods/chisels-bits.pw.toml"
-hash = "63b33b6b806d86ed0b0afb1b76d232d8417add65a3b3ba4fc8544e9207714549"
+hash = "8aaa288e2c247574e33f15247e124e61eda2a7255fa784245eb8ebdeeecc0c77"
 metafile = true
 
 [[files]]
@@ -440,7 +440,7 @@ metafile = true
 
 [[files]]
 file = "mods/creativecore.pw.toml"
-hash = "c6b1775243b9a910fbe78c85687889e071b8661e10e6ee735215c68d433acf13"
+hash = "8101372e798889cfdfd3269a234e21d2ac0d887177fc45e956443158b284bf27"
 metafile = true
 
 [[files]]
@@ -450,12 +450,12 @@ metafile = true
 
 [[files]]
 file = "mods/cubes-without-borders.pw.toml"
-hash = "2484b38bf65c7eceef1902fa2a1c3de97333a18d220dab213390da887c4141ee"
+hash = "9aa177833ebfeee5af11f5482898b945605775004abadcadd16f73ac35dbce85"
 metafile = true
 
 [[files]]
 file = "mods/cupboard.pw.toml"
-hash = "55f8f5c6152e6c0ceb79d38ca741910665754d1ce0755234b09318923e586e43"
+hash = "b3f22835a88837e84d2a37277a17c4e4078780bd06763947a8efd1b461da7199"
 metafile = true
 
 [[files]]
@@ -475,7 +475,7 @@ metafile = true
 
 [[files]]
 file = "mods/devices-mod.pw.toml"
-hash = "5178d20a4db97be7f2ce29f0794e4990793d050f8b885a1bd5fe4a614a8ffc67"
+hash = "a678d379a554830c4cba5c77076f4891025ac580fafbed2b394e7e2669e74347"
 metafile = true
 
 [[files]]
@@ -525,17 +525,17 @@ metafile = true
 
 [[files]]
 file = "mods/entitytexturefeatures.pw.toml"
-hash = "779e9bfc1649d279c4982068ee4d56c518a835eec4db140b8cb486799b182d3c"
+hash = "b5407b55aaf6beaa5d999680e6728d3bbcc08243692820b7da69cc3ee6a31af0"
 metafile = true
 
 [[files]]
 file = "mods/euphoria-patches.pw.toml"
-hash = "041674b7b42be0e3dfed5759bd162a4ab1f4a2fa9a9216ef7057c459d856faa4"
+hash = "bf615dd658ed81b7ace04f64d533831217e1c7e36025feafd01bf83df315c04f"
 metafile = true
 
 [[files]]
 file = "mods/every-compat.pw.toml"
-hash = "99857db04ebd4c6fedbff4dede7032163f15ecd355699b3a496018e87bb967c5"
+hash = "b16d1d7ee1fc62601a209b9bd8b944c7f6d4392109cb232ec611eabd53d294b8"
 metafile = true
 
 [[files]]
@@ -635,7 +635,7 @@ metafile = true
 
 [[files]]
 file = "mods/hammer-lib.pw.toml"
-hash = "87594c586f4f6f36bff4324e024581bda696970e9b3ebc072066e4ca3a1c7e12"
+hash = "e97373ade05284b4f5fcdd887d031a91b1342b0c62f22fb6d513cf819613f35b"
 metafile = true
 
 [[files]]
@@ -680,7 +680,7 @@ metafile = true
 
 [[files]]
 file = "mods/joy-of-painting.pw.toml"
-hash = "5b21ffe8e89b5b31876365b950b2e44fe6d51f8e3d6d3f8c639174ed4f9f8c9c"
+hash = "7920269a0577096a7fcc6f0c3b13cae9f4c7a237696ab18db580938d7e2c9476"
 metafile = true
 
 [[files]]
@@ -770,12 +770,12 @@ metafile = true
 
 [[files]]
 file = "mods/mekanism-additions.pw.toml"
-hash = "086e5173f9d4dd76196a67e6604b5787b5f17312a6c3db49b1651fe2d972fe16"
+hash = "c05acee9513dd19f732833a22605f34cb652822990c67e74077e729913c79ca9"
 metafile = true
 
 [[files]]
 file = "mods/mekanism-generators.pw.toml"
-hash = "0ec2ceb5602df266d2e07bdc0bc409cdd3d325a6b5136554787779cdf8057a27"
+hash = "ea216db4f83ab5b784865c18848f928235f2a9e2e3a73171de73f7ae672cc7e9"
 metafile = true
 
 [[files]]
@@ -785,7 +785,7 @@ metafile = true
 
 [[files]]
 file = "mods/mekanism-tools.pw.toml"
-hash = "efafea92ef966ffe7c3c31209b643a9bbcccb3a8a5a02347b49ff50e015980fe"
+hash = "c015d5962f213e02a3629ada95a6b3f90cd70ce0c5eb019b0e8ac15e44ba44fa"
 metafile = true
 
 [[files]]
@@ -795,7 +795,7 @@ metafile = true
 
 [[files]]
 file = "mods/mekanism.pw.toml"
-hash = "42061fd570a0b7a8063c0860056c6391593190caa0f12d3b49105e52a56817fe"
+hash = "22a4a8dafa79977f3459968c593fea7bc466c386e718b8bf6ca91a26f4b93909"
 metafile = true
 
 [[files]]
@@ -805,7 +805,7 @@ metafile = true
 
 [[files]]
 file = "mods/mezzconfig.pw.toml"
-hash = "31d0eea187dfa6496aaacdba12c638c01faa66f5c3fa7deabb59f024e38e6787"
+hash = "300d0f4c19cf41ec5e95c5b9c8f71b07721bdb4cd0375201a037755ddecd7113"
 metafile = true
 
 [[files]]
@@ -815,7 +815,7 @@ metafile = true
 
 [[files]]
 file = "mods/minecraft-comes-alive-reborn.pw.toml"
-hash = "db94a1d232303c6426cbecd0dd8eae19fbbf7720457d5ee4387dc343b9bac9af"
+hash = "6290483f7f40f29f86fb5b88115e4e39bebd508228de3e0e30bdbd32f513dd01"
 metafile = true
 
 [[files]]
@@ -975,7 +975,7 @@ metafile = true
 
 [[files]]
 file = "mods/polytone.pw.toml"
-hash = "9d937a18c45d97e551c97677f5ed65c0a31837ba63e3767dbca7a498dadb9d58"
+hash = "6fa47b0254f0c70777e6c2530d06d79098848c67841879fc55a30e4b82b05a3e"
 metafile = true
 
 [[files]]
@@ -1025,7 +1025,7 @@ metafile = true
 
 [[files]]
 file = "mods/put-a-plug-in-it!.pw.toml"
-hash = "12a70f3419a21c73b2768962aeb25648f8bb410b6b14da7f70017987d0fb8537"
+hash = "8fd611fb485fd9d96638689e0540359d3af6cd85d9526edb1e228c2099929c27"
 metafile = true
 
 [[files]]
@@ -1040,7 +1040,7 @@ metafile = true
 
 [[files]]
 file = "mods/railcraft-reborn.pw.toml"
-hash = "5534ca735d30e5e34c3368dde7d1f97cd34d1c134efb074cf5231f5a44e3816c"
+hash = "b9b1df721a0bc5ee198d1c051ab576b70bda95adf4c273dce91b0a8618c767e4"
 metafile = true
 
 [[files]]
@@ -1065,7 +1065,7 @@ metafile = true
 
 [[files]]
 file = "mods/sable.pw.toml"
-hash = "fadb5c9cfe145e51992894fe57209fc8f1696ef892ee9702a24c6205f042e9b2"
+hash = "00838cfa74376ea3a0cf52292d541f6a03f782ed0c2391211b3275a19984566d"
 metafile = true
 
 [[files]]
@@ -1155,12 +1155,12 @@ metafile = true
 
 [[files]]
 file = "mods/supermartijn642s-core-lib.pw.toml"
-hash = "82f1baf56347ea529f44fecc494d7814be75673e2fe140e27b9bbde7a8181a16"
+hash = "5c98e0e94eeb4867266a1d3cfabafa3f31922e8022b2228b80a250cf13b81a10"
 metafile = true
 
 [[files]]
 file = "mods/supplementaries.pw.toml"
-hash = "5f43daeca7f7fd7c869fd5722d2eb46f8feb31d9fbff108b921042903bdaff4c"
+hash = "7ad2f79116328f1651d94c8cda9340881430d847f31fd7ca87b601bca34be002"
 metafile = true
 
 [[files]]
@@ -1200,7 +1200,7 @@ metafile = true
 
 [[files]]
 file = "mods/veil.pw.toml"
-hash = "475a240821a858455d59d6e703a209a18bc24d692b4a2716dc42b46c558ffc83"
+hash = "174f14f91b030aa3aeb7e722e458276518b89c81dca8899c11e8899ceb166cac"
 metafile = true
 
 [[files]]
@@ -1215,7 +1215,7 @@ metafile = true
 
 [[files]]
 file = "mods/vs-hose-connectors.pw.toml"
-hash = "52c86942f80b262807611743be5991c4dfe2df66041a6503a46266d9e7ed4b96"
+hash = "0050721a61ee8df8a9fa9b887e29d917911d41393a7022d2a90c3ea7c6073231"
 metafile = true
 
 [[files]]
@@ -1235,7 +1235,7 @@ metafile = true
 
 [[files]]
 file = "mods/wavey-capes.pw.toml"
-hash = "215ae0d445df462bd276febe9a4cf7cdd0342ff055d7570fa93d6c87c30c0a3e"
+hash = "47daf06798db07909fd61558d4233a339865b87b0f13159f6ecc8076539d294b"
 metafile = true
 
 [[files]]
@@ -1294,7 +1294,7 @@ hash = "8d9082f6733b405c553611213f6210f4306bed4fcfdb5f2de177eb6818f93f8d"
 metafile = true
 
 [[files]]
-file = "shaderpacks/ComplementaryUnbound_r5.10.1 + EuphoriaPatches_1.11.7.txt"
+file = "shaderpacks/ComplementaryUnbound_r5.10.1 + EuphoriaPatches_1.11.8.txt"
 hash = "27a8ef366bf779492a686ab333b703c0a0bac290c4d1028e4443bcf3b105738c"
 
 [[files]]

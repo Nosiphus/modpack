@@ -1,13 +1,13 @@
 name = "MCA Reborn"
-filename = "mca-neoforge-7.8.3+1.21.1.jar"
+filename = "mca-neoforge-7.8.4+1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/1W98a849/versions/qtMgX7WE/mca-neoforge-7.8.3%2B1.21.1.jar"
+url = "https://cdn.modrinth.com/data/1W98a849/versions/yYdZNpJS/mca-neoforge-7.8.4%2B1.21.1.jar"
 hash-format = "sha512"
-hash = "99c8768c5fac632361daeba5f1194e36feaf6de22ff0ef65dea40204ee3ca99687baaaae6d2e586d445ea30c8c684802bfb278b4f55e0116a2de01e3972095a2"
+hash = "2b4ec063f5e3a99c2034c86c7a37957e88c8d63be3ae914e499ac277eaa0778ce37f1cb5c9670d280bac8ce4a90652d47d1d5692495e81651ea9a41c38858dc7"
 
 [update]
 [update.modrinth]
 mod-id = "1W98a849"
-version = "qtMgX7WE"
+version = "yYdZNpJS"
