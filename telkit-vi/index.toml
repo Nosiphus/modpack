@@ -38,7 +38,7 @@ hash = "5858563a55b6f41825d5c45779d17a2af51ac97fc74bd7d746bfed02e5fcff26"
 
 [[files]]
 file = "config/fancymenu/customization/Telkit VI.txt"
-hash = "062fec2faf6f89b7397f2484b44d98265044c37d1d1d910ae43894cf9b97f7fc"
+hash = "95ccf8e334c17c47d51a7b1f6e441dbea9c2580bc230040de4e64b335ad5ccbb"
 
 [[files]]
 file = "config/fancymenu/customization/chat_screen_layout.txt"
@@ -340,7 +340,7 @@ metafile = true
 
 [[files]]
 file = "mods/codechicken-lib.pw.toml"
-hash = "1e1678b169096708fcb92496f251260471221554f70ca0dab1b99f2a6b72ea7b"
+hash = "7e9d2995c415fd1c7009c6be5b8a3111110c9c862464c47cc36149978211d86b"
 metafile = true
 
 [[files]]
@@ -405,7 +405,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-deco.pw.toml"
-hash = "67a405e6307f900d168deaa954a4309c3b44a6025e4efd7b8e774b6f9d3a69cd"
+hash = "3f767e8bd0f5b73838dfdb902737992e3ea0130e2c49fe4849438a3817980b31"
 metafile = true
 
 [[files]]
@@ -485,7 +485,7 @@ metafile = true
 
 [[files]]
 file = "mods/drink-beer-refill.pw.toml"
-hash = "e48c58c6c2c660f7c45e7cfad3339317fee2edef0207a069b361134282f50cfa"
+hash = "b14374febe7c1ac006a86b26146757579092c0412d85993ba48d7703481017c2"
 metafile = true
 
 [[files]]
@@ -815,7 +815,7 @@ metafile = true
 
 [[files]]
 file = "mods/minecraft-comes-alive-reborn.pw.toml"
-hash = "6290483f7f40f29f86fb5b88115e4e39bebd508228de3e0e30bdbd32f513dd01"
+hash = "359e664a5034774f0fa7463b43c6ce1ff3c968b1f19af3bed7e6e90c73e24bcd"
 metafile = true
 
 [[files]]
@@ -840,12 +840,12 @@ metafile = true
 
 [[files]]
 file = "mods/modernfix.pw.toml"
-hash = "8eab9f6fec8c18bea930589bb4f2c65406092f503bed2f96c5c1ad7885dfdebc"
+hash = "1937c9ddf1829aef17687cbb1fa3b2dde504de1c853f9600e1cd6424c750488e"
 metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "bfd585d193a73549fd3276833f477a2405a2da45c8764f9ca38c6d3bc65a6b79"
+hash = "a6d31caa637ebc8c85f504093b244a7ce715b89ffb99b2a067d9e891498df93d"
 metafile = true
 
 [[files]]
@@ -1025,7 +1025,7 @@ metafile = true
 
 [[files]]
 file = "mods/put-a-plug-in-it!.pw.toml"
-hash = "8fd611fb485fd9d96638689e0540359d3af6cd85d9526edb1e228c2099929c27"
+hash = "c36e12a01a34bd8f3eebb8af640ae36598017e84978e465c6daa3a992fa293e1"
 metafile = true
 
 [[files]]
@@ -1095,7 +1095,7 @@ metafile = true
 
 [[files]]
 file = "mods/sgjourney.pw.toml"
-hash = "ba11373ad0cda0bcdaad2376d526f4604015adbde4c305536efcb1aa00035368"
+hash = "379f38efedd98e16862e1c46146318edb8cecd64972eaa9e530640afacf7eebd"
 metafile = true
 
 [[files]]
@@ -1180,7 +1180,7 @@ metafile = true
 
 [[files]]
 file = "mods/tesseract.pw.toml"
-hash = "d98654cc5c06fb035f3abef15fa1cf7008366c4c9aaeca473f38b129d6d77cf6"
+hash = "3ae5d1a2694db663e846c608108e231fdd31455789aeb685607086fb5d7c9bed"
 metafile = true
 
 [[files]]
@@ -1200,7 +1200,7 @@ metafile = true
 
 [[files]]
 file = "mods/veil.pw.toml"
-hash = "174f14f91b030aa3aeb7e722e458276518b89c81dca8899c11e8899ceb166cac"
+hash = "1262c6bc4b746a395c40feb9148c865dd4e64d7cab9ed6e1f6bda876a811fa91"
 metafile = true
 
 [[files]]

@@ -1,13 +1,13 @@
 name = "Tesseract"
-filename = "tesseract-1.0.40-neoforge-mc1.21.jar"
+filename = "tesseract-1.0.41-neoforge-mc1.21.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/OUhp5O2m/versions/IChJYXyH/tesseract-1.0.40-neoforge-mc1.21.jar"
+url = "https://cdn.modrinth.com/data/OUhp5O2m/versions/S2YWmSk0/tesseract-1.0.41-neoforge-mc1.21.jar"
 hash-format = "sha512"
-hash = "b3cfdfffceb42a4a0e9bcedc07a2c6619849251b0dbd6d1bd6e608dc3c36e31cf3156941da624df37e872052a89136ea27b34185607bf7c1e857e04f7fc8b262"
+hash = "743dc95496ba17a1408edf4422259bfc90e7205ecac1f6f1d0dbe5ea6a81efbe590272d932073589cc17029c2f508ebf71311fab7b006d3c4f5b68dffacbba6c"
 
 [update]
 [update.modrinth]
 mod-id = "OUhp5O2m"
-version = "IChJYXyH"
+version = "S2YWmSk0"
