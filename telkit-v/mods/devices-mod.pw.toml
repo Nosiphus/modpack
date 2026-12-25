@@ -1,13 +1,13 @@
 name = "Ultreon Devices Mod"
-filename = "devices-forge-0.8.4.jar"
+filename = "devices-forge-0.8.6.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/YDa5wT4H/versions/uyYeHRob/devices-forge-0.8.4.jar"
-hash-format = "sha1"
-hash = "9c2fdeeff16082aa4cfbc1c73ee08edfa1c54c6b"
+url = "https://cdn.modrinth.com/data/YDa5wT4H/versions/c160bLej/devices-forge-0.8.6.jar"
+hash-format = "sha512"
+hash = "54d533e255c7ee50864069418425eb68807c39f2a2f039c1a5d4c387a6cebcebfac23b27370decb982bfac3e7533b2fc73cb0e88132f234e43c806a3cebb277f"
 
 [update]
 [update.modrinth]
 mod-id = "YDa5wT4H"
-version = "uyYeHRob"
+version = "c160bLej"

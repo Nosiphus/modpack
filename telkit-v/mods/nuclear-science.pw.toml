@@ -1,13 +1,13 @@
 name = "Nuclear Science"
-filename = "Nuclear Science-1.20.1-0.9.4.jar"
+filename = "Nuclear Science-1.20.1-0.10.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/aH4Sud5i/versions/FXcE5M7t/Nuclear%20Science-1.20.1-0.9.4.jar"
+url = "https://cdn.modrinth.com/data/aH4Sud5i/versions/RsBgCmPp/Nuclear%20Science-1.20.1-0.10.0.jar"
 hash-format = "sha512"
-hash = "49c5fd1b6f01b84ebeb00ff5d0075d23127f24994e412e5a620b8cfb35aeef87ce0b7012737b40116e3e3c813872ed11948db0b705f111fcfa94138769694fdf"
+hash = "8949a023e3427dd36d94b40be51a08b1c4e25f8642105c26668cc630abde1c5131cbd6bbe02325e7bbcb0e3ea2cc27e02d88936363ed9e235eaf353e33928224"
 
 [update]
 [update.modrinth]
 mod-id = "aH4Sud5i"
-version = "FXcE5M7t"
+version = "RsBgCmPp"

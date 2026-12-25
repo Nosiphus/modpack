@@ -1,13 +1,13 @@
 name = "AmbientSounds"
-filename = "AmbientSounds_FORGE_v6.3.11_mc1.20.1.jar"
+filename = "AmbientSounds_FORGE_v6.4.1_mc1.20.1.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/fM515JnW/versions/YOYpWGZg/AmbientSounds_FORGE_v6.3.11_mc1.20.1.jar"
+url = "https://cdn.modrinth.com/data/fM515JnW/versions/4sj0l48C/AmbientSounds_FORGE_v6.4.1_mc1.20.1.jar"
 hash-format = "sha512"
-hash = "fe83669162df1b24702f3f2356273db57bf7baca1ada2a5d269ec4354eb99ad768338f3c3ef33e791c5bed89b04ed46a1d23a08ce1b48e220f4fee2c3ccef856"
+hash = "a5856c3a8fa9b9cbdad9da8ca9e485967d727fcd06240972d578f49efba1600d7948fca5da7f80769e9fb2d99ac13f6b44fdae38dd1b52ca298b7d5e488f36ff"
 
 [update]
 [update.modrinth]
 mod-id = "fM515JnW"
-version = "YOYpWGZg"
+version = "4sj0l48C"

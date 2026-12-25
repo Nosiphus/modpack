@@ -1,13 +1,13 @@
 name = "MrCrayFish's Furniture Mod (Legacy Continued) + Nosiphus Furniture Mod"
-filename = "cfm-nfm-forge-2026.11.25-1.20.1.jar"
+filename = "cfm-nfm-forge-2026.12.24-1.20.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "2c6bbab496f1ea1d592a97867865f4dc7b8f0e6f"
+hash = "5ed769694702fdbd3da8d56f98bbea483e8072c3"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9821522
+file-id = 10569443
 project-id = 593876

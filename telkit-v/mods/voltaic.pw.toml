@@ -1,13 +1,13 @@
 name = "Voltaic"
-filename = "Voltaic-1.20.1-1.2.2.jar"
+filename = "Voltaic-1.20.1-1.2.4.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/kzF5itx6/versions/WYa7j7wZ/Voltaic-1.20.1-1.2.2.jar"
+url = "https://cdn.modrinth.com/data/kzF5itx6/versions/VlNCJvAo/Voltaic-1.20.1-1.2.4.jar"
 hash-format = "sha512"
-hash = "7dd967567240a5684f16ad244b3bd4677a8040c1a321f5e44b64317cb5a925dc849a9a2cb29fbece67c0d882e157f2ebecb85518803a987596980413a4389bdd"
+hash = "a55ea146009c1010a416fc168a0fc120cfc72b137f5230fb79819131f812ebcd640e3641fd605a20af05528164aa508ac4fe9b0a6ea577082bbadbc7d1966402"
 
 [update]
 [update.modrinth]
 mod-id = "kzF5itx6"
-version = "WYa7j7wZ"
+version = "VlNCJvAo"

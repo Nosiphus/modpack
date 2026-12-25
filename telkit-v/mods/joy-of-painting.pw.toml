@@ -1,13 +1,13 @@
 name = "Joy of Painting"
-filename = "xercapaint-1.20.1-2.0.0.jar"
+filename = "xercapaint-1.20.1-3.0.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/YOs4tZea/versions/lK1v231e/xercapaint-1.20.1-2.0.0.jar"
+url = "https://cdn.modrinth.com/data/YOs4tZea/versions/xE7FXVIA/xercapaint-1.20.1-3.0.0.jar"
 hash-format = "sha512"
-hash = "77e5256bb270b1714185d6961b274f1929c0802577edc5add5a42aaab0c68bcaf30422e44745c36c2510c654b7e33e158a9349f103c733651ecafe5c468df507"
+hash = "1834944693473b1413627fd00f13be1987c63971dfdacaf6aea50a626815375a714d1f7bed83947c5432892b34bc9055c5bed9d9238dbebf9fb02216f2cfeeb4"
 
 [update]
 [update.modrinth]
 mod-id = "YOs4tZea"
-version = "lK1v231e"
+version = "xE7FXVIA"

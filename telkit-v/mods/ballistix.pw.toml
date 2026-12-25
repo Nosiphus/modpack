@@ -1,13 +1,13 @@
 name = "Ballistix"
-filename = "Ballistix-1.20.1-1.2.3.jar"
+filename = "Ballistix-1.20.1-1.3.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/XeEYk41R/versions/uFyTtKUD/Ballistix-1.20.1-1.2.3.jar"
+url = "https://cdn.modrinth.com/data/XeEYk41R/versions/fhJCBC21/Ballistix-1.20.1-1.3.0.jar"
 hash-format = "sha512"
-hash = "e36e0020ebbbd35ba0efa1e0a9b970f06aaeb5e05279253bce199b5d7978a6a55f4b6e6dc6c03a660990f26552f5525208f22fbf7077f583b871c20d083a1a8e"
+hash = "c830f899463575328af8b764f29a990d980f900508f1d1a16af9904e2448d7f376adfe87b1d80e31df68ff84180946aa78ee474bfdd714ed34b9a33a41a3f96a"
 
 [update]
 [update.modrinth]
 mod-id = "XeEYk41R"
-version = "uFyTtKUD"
+version = "fhJCBC21"

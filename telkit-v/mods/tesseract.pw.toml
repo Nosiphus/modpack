@@ -1,13 +1,13 @@
 name = "Tesseract"
-filename = "tesseract-1.0.40-forge-mc1.20.1.jar"
+filename = "tesseract-1.0.41-forge-mc1.20.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/OUhp5O2m/versions/iCwAMP7h/tesseract-1.0.40-forge-mc1.20.1.jar"
+url = "https://cdn.modrinth.com/data/OUhp5O2m/versions/o5uu2uSV/tesseract-1.0.41-forge-mc1.20.1.jar"
 hash-format = "sha512"
-hash = "8b881315cd339ecbd92455471dfe9c2af804aeefca4c80f09d5ceb59a12a1177e79ce6e304b4c46366e3aded1353fd8d23c22ace0be47c5f2b77bf429bcfdc0e"
+hash = "333a154980d649b55bd8461b234a6a22ffc4d5eda9b6fd1796d9205f0367ca45a089a9e769e198178688460396cde6323ebd435d2156e8507119742b2a2ded15"
 
 [update]
 [update.modrinth]
 mod-id = "OUhp5O2m"
-version = "iCwAMP7h"
+version = "o5uu2uSV"
