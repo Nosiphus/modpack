@@ -409,8 +409,18 @@ hash = "3f767e8bd0f5b73838dfdb902737992e3ea0130e2c49fe4849438a3817980b31"
 metafile = true
 
 [[files]]
+file = "mods/create-deep-seas.pw.toml"
+hash = "2e66c6b8dfb44b6e011076265ffa7bbb334da429ab889af7e0e0e8558108b129"
+metafile = true
+
+[[files]]
 file = "mods/create-nowheel.pw.toml"
 hash = "b5c4217d430af59d3243e8717ad09398864b726272e1ded301f182604d704a45"
+metafile = true
+
+[[files]]
+file = "mods/create-pantographs-and-wires.pw.toml"
+hash = "601229dee391c9a16ad43a64318d2b6ff5b4c403582ef394bbd0568991218d43"
 metafile = true
 
 [[files]]
@@ -481,6 +491,11 @@ metafile = true
 [[files]]
 file = "mods/distanthorizons.pw.toml"
 hash = "3491403454c1f58ccb5473420e2dbfa1064d6ff993ca8d36e69364feb4e5b7a6"
+metafile = true
+
+[[files]]
+file = "mods/dragonlib.pw.toml"
+hash = "724608c8b04584f2644867fffaff0d9620f469268b2ab3a796ec9e4f3b243dfa"
 metafile = true
 
 [[files]]
@@ -711,6 +726,11 @@ metafile = true
 [[files]]
 file = "mods/lithium.pw.toml"
 hash = "51e129832b04acd57da470fc41725bad5e101b6a6b1d4901fd8ea7a92b14e13d"
+metafile = true
+
+[[files]]
+file = "mods/loconautics.pw.toml"
+hash = "113b53a939d630325f12958db4bf45e8bb15b04b508a585ec51e60a34f3ff195"
 metafile = true
 
 [[files]]
@@ -979,6 +999,11 @@ hash = "6fa47b0254f0c70777e6c2530d06d79098848c67841879fc55a30e4b82b05a3e"
 metafile = true
 
 [[files]]
+file = "mods/power-grid.pw.toml"
+hash = "22cf5579fbc67af2ac84358af3c390c6235fabd6cd6cc3828021349b588f4bdb"
+metafile = true
+
+[[files]]
 file = "mods/prickle.pw.toml"
 hash = "c99c5bac469e8d6ece5aae80f08635e3bbb8367f0c586b6288573c725faefe69"
 metafile = true
@@ -1061,6 +1086,11 @@ metafile = true
 [[files]]
 file = "mods/remorphed.pw.toml"
 hash = "8d6f626caebf4182d570638efae6ffbc46c94fb327c834e2800b7ba50d233dee"
+metafile = true
+
+[[files]]
+file = "mods/sable-floaters.pw.toml"
+hash = "c42baf8cbdfb0017d85efd255fd1211541af33a6ef2fd0d63a7107ff51753109"
 metafile = true
 
 [[files]]
