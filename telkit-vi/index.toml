@@ -999,11 +999,6 @@ hash = "6fa47b0254f0c70777e6c2530d06d79098848c67841879fc55a30e4b82b05a3e"
 metafile = true
 
 [[files]]
-file = "mods/power-grid.pw.toml"
-hash = "22cf5579fbc67af2ac84358af3c390c6235fabd6cd6cc3828021349b588f4bdb"
-metafile = true
-
-[[files]]
 file = "mods/prickle.pw.toml"
 hash = "c99c5bac469e8d6ece5aae80f08635e3bbb8367f0c586b6288573c725faefe69"
 metafile = true
