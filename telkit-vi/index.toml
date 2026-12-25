@@ -38,7 +38,7 @@ hash = "5858563a55b6f41825d5c45779d17a2af51ac97fc74bd7d746bfed02e5fcff26"
 
 [[files]]
 file = "config/fancymenu/customization/Telkit VI.txt"
-hash = "95ccf8e334c17c47d51a7b1f6e441dbea9c2580bc230040de4e64b335ad5ccbb"
+hash = "34d42f7187bf2eaf0cd3f65342ffc9de5ae7b7e2c807b156471af481be2d2b5f"
 
 [[files]]
 file = "config/fancymenu/customization/chat_screen_layout.txt"
@@ -480,7 +480,7 @@ metafile = true
 
 [[files]]
 file = "mods/distanthorizons.pw.toml"
-hash = "2a53305675ed19d31c4cfb445cf93c07488ff50ae35fd572490ed174e2844138"
+hash = "3491403454c1f58ccb5473420e2dbfa1064d6ff993ca8d36e69364feb4e5b7a6"
 metafile = true
 
 [[files]]
@@ -890,7 +890,7 @@ metafile = true
 
 [[files]]
 file = "mods/nosifix.pw.toml"
-hash = "6d86e89de1b7f84fa1527782300f988b8f1f9abded1e4f38c65f965607cc1837"
+hash = "d76031ce5f32e7f74d17cc3ea9dc9844c4942ad1d0e48a468d28bedf58684809"
 metafile = true
 
 [[files]]
@@ -900,7 +900,7 @@ metafile = true
 
 [[files]]
 file = "mods/nosiphus-furniture-mod.pw.toml"
-hash = "85a0f3466df9639f71de3168b74e3df01966251e1230b88867d6d72a430a1662"
+hash = "421c413020a402c59d5bd935ce317a7bdf0bb6edcdfa29647862c1cf93d04bd5"
 metafile = true
 
 [[files]]
