@@ -1,0 +1,13 @@
+name = "[YM!] Veil Iris Lights Compat (VILC)"
+filename = "ymvilc-v1.9.1-neoforge-1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/MJEsr0LL/versions/rcO6w6eF/ymvilc-v1.9.1-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "2d8553600fdcaa30f1b31c8dec0f99d389483e614741594d56f671583663d0cf1b0917359406276ef9bda8bc9f07491ad0c2e57df65fb33ef2b351f24f945108"
+
+[update]
+[update.modrinth]
+mod-id = "MJEsr0LL"
+version = "rcO6w6eF"

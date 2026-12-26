@@ -1,0 +1,13 @@
+name = "[YM!] Duct Tape"
+filename = "ymducttape-v0.3.0-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/MLF8CCqG/versions/E56qvz5i/ymducttape-v0.3.0-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "0b2f1d048b697c33c6a9f25b543e3a7bdd1a4697454926a3f8c21516f4fed8bfd2fbde73637d24729738e9a18cff821ed0d976df9c0a40e9311ee30eb509d4f3"
+
+[update]
+[update.modrinth]
+mod-id = "MLF8CCqG"
+version = "E56qvz5i"

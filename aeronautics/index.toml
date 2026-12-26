@@ -744,11 +744,6 @@ hash = "2e082857985c7550efdad38a1997b9805051b07fb61b0cd30921e786a8521130"
 metafile = true
 
 [[files]]
-file = "mods/cooks-collection.pw.toml"
-hash = "a5c4204fd3868afdf361a32927caa187bd556521ad862bf03cfd42e7cffd78b5"
-metafile = true
-
-[[files]]
 file = "mods/corpse-x-curios-api-compat.pw.toml"
 hash = "1037ac6a92d34495262aaae74054f8530cd953beaef6b36738ff19b3cca08c38"
 metafile = true
@@ -1049,6 +1044,11 @@ hash = "113b53a939d630325f12958db4bf45e8bb15b04b508a585ec51e60a34f3ff195"
 metafile = true
 
 [[files]]
+file = "mods/mezzconfig.pw.toml"
+hash = "300d0f4c19cf41ec5e95c5b9c8f71b07721bdb4cd0375201a037755ddecd7113"
+metafile = true
+
+[[files]]
 file = "mods/miku-plushies.pw.toml"
 hash = "ed628d978c289c3dd080063978e9b165dbe0c8b64e0f90e97bceaecab213d96e"
 metafile = true
@@ -1254,6 +1254,11 @@ hash = "1344b46914dea0cb230ff44cf99b3cada2fe1c368c9096ec36272afab1ef84ad"
 metafile = true
 
 [[files]]
+file = "mods/veil-iris-lights-compat.pw.toml"
+hash = "ad7226bde912d9fa1a6a8a076b841a6c35a0b21e7793bb5703e821d0f4d58a13"
+metafile = true
+
+[[files]]
 file = "mods/veil.pw.toml"
 hash = "1262c6bc4b746a395c40feb9148c865dd4e64d7cab9ed6e1f6bda876a811fa91"
 metafile = true
@@ -1281,6 +1286,11 @@ metafile = true
 [[files]]
 file = "mods/yacl.pw.toml"
 hash = "539f362e9e192cf3b2813e0dfdfc51a5e6814129c6e82a9733842529beea6242"
+metafile = true
+
+[[files]]
+file = "mods/ym-ducttape.pw.toml"
+hash = "5305960aa2e4bfc2a70fa5903c26114e3c6a5616fc88900abc80b23d185c3ba3"
 metafile = true
 
 [[files]]
