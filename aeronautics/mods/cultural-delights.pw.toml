@@ -1,13 +1,13 @@
 name = "Cultural Delights"
-filename = "culturaldelights-1.21.1-0.18.1.jar"
+filename = "culturaldelights-1.21.1-0.19.9.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/YttyNOFA/versions/jL5hP1qm/culturaldelights-1.21.1-0.18.1.jar"
+url = "https://cdn.modrinth.com/data/YttyNOFA/versions/1KxbKFYC/culturaldelights-1.21.1-0.19.9.jar"
 hash-format = "sha512"
-hash = "dd6c3885df4405ab958a3b7f2f4d593f31dc0386051f180a231da298d7963d5a989f903886b66b485fa99760f81bc60c00c098bddae6e3a218c635e1b422d965"
+hash = "79c664b471a135a699322b36cf3c646e9c702502c205e828c29cd660406a1054b025061619a6b09e46d08777799d65693e0bd83cfb0b0c37395cbadcd7ca780b"
 
 [update]
 [update.modrinth]
 mod-id = "YttyNOFA"
-version = "jL5hP1qm"
+version = "1KxbKFYC"

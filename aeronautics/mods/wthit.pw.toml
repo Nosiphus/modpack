@@ -1,13 +1,13 @@
 name = "WTHIT"
-filename = "wthit-1.21.1-neo-12.10.2.jar"
+filename = "wthit-1.21.1-neo-12.11.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/6AQIaxuO/versions/IeXnWQRE/wthit-1.21.1-neo-12.10.2.jar"
+url = "https://cdn.modrinth.com/data/6AQIaxuO/versions/1MZXi2LH/wthit-1.21.1-neo-12.11.0.jar"
 hash-format = "sha512"
-hash = "b5310bc63f4d724e6f15340be502346a322c7cee9af3d4f0ef2e2556500b69f6db12a1efc4d38850dfb18c5c3aa03dbc5277e47f9bc3bb6c2785ce036b833767"
+hash = "4c39f2049c44ce6c82b094f49d72f0da6d718f376174bf30b5adebce7fb1dba955f7c692cdb07e6057822d347dfa8c548315a65acc280b3a845392b9ab02076b"
 
 [update]
 [update.modrinth]
 mod-id = "6AQIaxuO"
-version = "IeXnWQRE"
+version = "1MZXi2LH"

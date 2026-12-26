@@ -1,13 +1,13 @@
 name = "Miku Plushies"
-filename = "miku-plushie-2.0-1.21.1.jar"
+filename = "miku_plushie-neoforge-1.21.1-3.0.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/LnqZM7XU/versions/UsG3L0dr/miku-plushie-2.0-1.21.1.jar"
+url = "https://cdn.modrinth.com/data/LnqZM7XU/versions/qKoM5cEQ/miku_plushie-neoforge-1.21.1-3.0.0.jar"
 hash-format = "sha512"
-hash = "b80ab48d49fd9b7ffa3840318e736dd96507a14bc761c4c7405747ee2dbef016b55ea84a7d7ad3442411fcfacea0c4606911ac60d991a3f37f0798d12a64fd3c"
+hash = "153110e4101525c7bdb09a132f4ac192dc89f5887991b99f2166b7aa0c962c0c41d26bf520b6961d44c4c224d48bfecb68b82b5abbe1a946d163adc7558c0ae7"
 
 [update]
 [update.modrinth]
 mod-id = "LnqZM7XU"
-version = "UsG3L0dr"
+version = "qKoM5cEQ"
