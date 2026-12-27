@@ -1,13 +1,13 @@
 name = "Underground Village, Stoneholm"
-filename = "underground_village-neoforge-3.1.2+1.21.1.jar"
+filename = "underground_village-neoforge-3.1.3+1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/KmyhssPl/versions/mMYO0nlw/underground_village-neoforge-3.1.2%2B1.21.1.jar"
+url = "https://cdn.modrinth.com/data/KmyhssPl/versions/TgYC6IHv/underground_village-neoforge-3.1.3%2B1.21.1.jar"
 hash-format = "sha512"
-hash = "19ce5e284f7306c9b039a591e565598598aae0cad325d07e22b983d784c52f959d89cd19b71a22ccb6bc706bdbb6eead70dbe098db80cf5ecbf83ad8b81e9bed"
+hash = "8e1237aa068d02f932d6f4688bc3a61997982746e3728390e889d3970085c00caf2c60ee1a7e9c47de987453dfcd7ba3c55b9ea2215231b0bee0feb81efa4f2a"
 
 [update]
 [update.modrinth]
 mod-id = "KmyhssPl"
-version = "mMYO0nlw"
+version = "TgYC6IHv"

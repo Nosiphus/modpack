@@ -1,16 +1,16 @@
 name = "Telkit VI"
 author = "Nosiphus"
-version = "2026.12.25"
+version = "2026.12.27"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "ebd00db2f489bde2519bf0dbc0468cefa26d597b4cd1a29b4fa795d60919470f"
+hash = "c9b3e0a2ad60493c3c0e9b59cb42c3362dca22235ac5ebc943ea7356bd0ea51f"
 
 [versions]
 minecraft = "1.21.1"
-neoforge = "21.1.268"
+neoforge = "21.1.269"
 
 [options]
 acceptable-game-versions = ["1.21"]

@@ -650,7 +650,7 @@ metafile = true
 
 [[files]]
 file = "mods/azurelib.pw.toml"
-hash = "ab974b2072c90affdd1a1e34c6fc13b87fd27d67d3dfab291421601ef72cbb3b"
+hash = "e61ddf4bd951770c9c27bc895ef4d87353592c6423d17b2a0e50ea262496b62d"
 metafile = true
 
 [[files]]
@@ -670,7 +670,7 @@ metafile = true
 
 [[files]]
 file = "mods/better-library.pw.toml"
-hash = "73f6336113170bc505939f265477717afbeefd46d92b4f70b0bbccb41163ca71"
+hash = "171a056136678847dff39e5f49ffb7e7ea4d61b40d3afe4db783d0200a122f6b"
 metafile = true
 
 [[files]]
@@ -900,7 +900,7 @@ metafile = true
 
 [[files]]
 file = "mods/dragonlib.pw.toml"
-hash = "724608c8b04584f2644867fffaff0d9620f469268b2ab3a796ec9e4f3b243dfa"
+hash = "0cb381bbf96625c9a5abe40304f8daa150939b40c711c01875b0ee18783290e2"
 metafile = true
 
 [[files]]
@@ -1010,7 +1010,7 @@ metafile = true
 
 [[files]]
 file = "mods/kotlin-for-forge.pw.toml"
-hash = "52be2f8af37fa9a10f817b3a676e56c9cdf33a3632048d8e922312878244b794"
+hash = "72e9372cfead0a5d2578da09c2a5d0611a1533251a460545c57bdc89cb5f45bc"
 metafile = true
 
 [[files]]
@@ -1055,7 +1055,7 @@ metafile = true
 
 [[files]]
 file = "mods/modernfix.pw.toml"
-hash = "1937c9ddf1829aef17687cbb1fa3b2dde504de1c853f9600e1cd6424c750488e"
+hash = "6f58d8d46e899edf8825be7debebe72ce0f78eac9c415d886509f6de019078d7"
 metafile = true
 
 [[files]]
@@ -1065,7 +1065,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "a6d31caa637ebc8c85f504093b244a7ce715b89ffb99b2a067d9e891498df93d"
+hash = "a431385917783360aa1fb7ab5bea3bcef7c759cc09bf892fed91b3dc4c7f1c70"
 metafile = true
 
 [[files]]
@@ -1140,7 +1140,7 @@ metafile = true
 
 [[files]]
 file = "mods/polytone.pw.toml"
-hash = "6fa47b0254f0c70777e6c2530d06d79098848c67841879fc55a30e4b82b05a3e"
+hash = "05c6c572e13f9abd0c82dc35361dd33a6763892188041c7ed1e357af5dbd4ace"
 metafile = true
 
 [[files]]
@@ -1210,12 +1210,12 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-backpacks.pw.toml"
-hash = "db09b78d9159698100a35ab1f3f512cb9954f1bc1b387eea429ccbbf168a96e0"
+hash = "08bcdc7737c02a1cf772f81f07af81f2bf1c036272e93528a97185482b44b3bf"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "fef117077d5d4b9a907f3960773bd1129822d2f2fca1b3dfe63c3ca19670bd48"
+hash = "4e92b728606131bb5bdb993af6052baaad4c5059e0720bf11348cb7f7cd80ab8"
 metafile = true
 
 [[files]]
@@ -1230,7 +1230,7 @@ metafile = true
 
 [[files]]
 file = "mods/ssrd.pw.toml"
-hash = "600470bd7f40c19edfb25fdcbdda79bf1060001824793597e68ab07a1b1175f5"
+hash = "e5cd9b7f54497b7ccea5dca8886ae26a830bdb779347de7ed9b02a0de1a1539f"
 metafile = true
 
 [[files]]
@@ -1245,7 +1245,7 @@ metafile = true
 
 [[files]]
 file = "mods/underground-village,-stoneholm.pw.toml"
-hash = "dadba552760afa9f511540e3ed6347e06a3ba75db24fd6b7c6b538f0468d4cf9"
+hash = "df00bf44518e9714a473be7575aa008827c666282bd6fe84c7770fc601ceb323"
 metafile = true
 
 [[files]]
