@@ -38,7 +38,7 @@ hash = "5858563a55b6f41825d5c45779d17a2af51ac97fc74bd7d746bfed02e5fcff26"
 
 [[files]]
 file = "config/fancymenu/customization/Telkit VI.txt"
-hash = "7bd8bb75590c3d8075bef1d81ae2d72cad720e06a860d4ffb08c891bf3f1102f"
+hash = "696e6d78aae544c9b81b121d6c431f8e185cc252021bcf2b887c7a00be2807b2"
 
 [[files]]
 file = "config/fancymenu/customization/chat_screen_layout.txt"
@@ -140,7 +140,7 @@ metafile = true
 
 [[files]]
 file = "mods/alltheleaks.pw.toml"
-hash = "086cb09b402389a49e01f984e1898dd688b490fba4c42fef9ca274b5dc5f648a"
+hash = "84bb1c9bde75416ec6299067c47953e30f2475d717aa9c85af1f9e548d32278e"
 metafile = true
 
 [[files]]
@@ -155,7 +155,7 @@ metafile = true
 
 [[files]]
 file = "mods/amendments.pw.toml"
-hash = "ebbd7930a1ffe2add75dfbec74c1482905362260c59701f9bcc1768c589d9a5a"
+hash = "c173e6dd236b2a0d6ba8de0c19c5a63e0075797066f6be1d39c8ae79c03b439e"
 metafile = true
 
 [[files]]
@@ -215,7 +215,7 @@ metafile = true
 
 [[files]]
 file = "mods/badoptimizations.pw.toml"
-hash = "039e611740e4495025891315da7e89779e5aee9243591a6b06e2c02b36075abf"
+hash = "b6ded3d1fd7a2685f65ab5ffb8af22d79f44161344cd339952b4ef6a76cc935c"
 metafile = true
 
 [[files]]
@@ -255,7 +255,7 @@ metafile = true
 
 [[files]]
 file = "mods/biomes-o-plenty.pw.toml"
-hash = "a4931e5abbec081a08ab3a1d69b2d470596b6361d707a7756f6ad34c0f21f81e"
+hash = "97b081b248aa6b5da77afed2108a7b8ca3753efd59b66bfbc0396a911fe53a1f"
 metafile = true
 
 [[files]]
@@ -300,7 +300,7 @@ metafile = true
 
 [[files]]
 file = "mods/cc-tweaked.pw.toml"
-hash = "4994aea04371402e19cfed72af81bb9ceb6d180b507df0408a7abf0764f53d15"
+hash = "4d5fe67a4b790805e7375f2925b5aa1aa0f06ba0fce7179b53971054f76ad135"
 metafile = true
 
 [[files]]
@@ -545,7 +545,7 @@ metafile = true
 
 [[files]]
 file = "mods/every-compat.pw.toml"
-hash = "b16d1d7ee1fc62601a209b9bd8b944c7f6d4392109cb232ec611eabd53d294b8"
+hash = "dda0d08b83516833f21cdb17f9b8589c65f0ad536c0611d83538f6f8ef1b35ae"
 metafile = true
 
 [[files]]
@@ -650,7 +650,7 @@ metafile = true
 
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
-hash = "4601b9be31b6e131dca8a148c974d015444bcac7c82fcb66fbd8751a67933a5d"
+hash = "fb7c46ad2250381ea95f4a606032036d512f16791378dd92c08a9981dd43319f"
 metafile = true
 
 [[files]]
@@ -830,7 +830,7 @@ metafile = true
 
 [[files]]
 file = "mods/minecraft-comes-alive-reborn.pw.toml"
-hash = "eea7ac7c59fc96a2b681e058969fda36694384cdcf4cd7f14226505f5bcb872a"
+hash = "3c70bb16e8c3ecc84ccf8471ef65d3951e9cd18b81a895f2077a08fdd4e74e72"
 metafile = true
 
 [[files]]
@@ -860,7 +860,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "a431385917783360aa1fb7ab5bea3bcef7c759cc09bf892fed91b3dc4c7f1c70"
+hash = "90d85a64c76220e48595775dc736d62e25a1525f79202e56f688862e7d34c5fb"
 metafile = true
 
 [[files]]
@@ -990,7 +990,7 @@ metafile = true
 
 [[files]]
 file = "mods/polytone.pw.toml"
-hash = "05c6c572e13f9abd0c82dc35361dd33a6763892188041c7ed1e357af5dbd4ace"
+hash = "6d1a42fd277c1656b566ec3c0b9078631b0097ed1794af375b12ad917bd53f6c"
 metafile = true
 
 [[files]]
@@ -1170,12 +1170,12 @@ metafile = true
 
 [[files]]
 file = "mods/ssrd.pw.toml"
-hash = "e5cd9b7f54497b7ccea5dca8886ae26a830bdb779347de7ed9b02a0de1a1539f"
+hash = "1554046a51a42bb8496d2eaec3f979a6545c2827dcf0b7c37745b6045120e726"
 metafile = true
 
 [[files]]
 file = "mods/supermartijn642s-config-lib.pw.toml"
-hash = "62bd7012826fdcccf17a089055be67f87fb7335c88e73efc52bc9e51a1bf3188"
+hash = "e9fbb4dbb90b8416ad00b285e9d96ffae2a431e32b9627238ee47786529a1ef9"
 metafile = true
 
 [[files]]
@@ -1185,7 +1185,7 @@ metafile = true
 
 [[files]]
 file = "mods/supplementaries.pw.toml"
-hash = "3b08342102beffbefd944c9da1ee079193d0d9f7cbe430bbc3582a51f693fa68"
+hash = "532b616d7f46af6134a1656ae3b39b0a26287a2a4b1bf5aa1c7ebd2304767daa"
 metafile = true
 
 [[files]]
@@ -1230,7 +1230,7 @@ metafile = true
 
 [[files]]
 file = "mods/veil.pw.toml"
-hash = "1262c6bc4b746a395c40feb9148c865dd4e64d7cab9ed6e1f6bda876a811fa91"
+hash = "7fb5f8149c7ab85b75ad11ead93b843a47d029d58382598323a29ae0ed29a452"
 metafile = true
 
 [[files]]
