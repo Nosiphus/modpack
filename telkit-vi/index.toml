@@ -38,7 +38,7 @@ hash = "5858563a55b6f41825d5c45779d17a2af51ac97fc74bd7d746bfed02e5fcff26"
 
 [[files]]
 file = "config/fancymenu/customization/Telkit VI.txt"
-hash = "696e6d78aae544c9b81b121d6c431f8e185cc252021bcf2b887c7a00be2807b2"
+hash = "c2f39860c8225db54737b546765ab7d76f0d9bf61a2b805ce49fab48827d1818"
 
 [[files]]
 file = "config/fancymenu/customization/chat_screen_layout.txt"
@@ -290,7 +290,7 @@ metafile = true
 
 [[files]]
 file = "mods/cb-multipart.pw.toml"
-hash = "c09e2c7df60d3d247a443a8b788d1fc55278246e3e1e151b5a27e31b01ee0dbc"
+hash = "ceebb1d1cd3cbe803ef86f0018052c48cdc21a478d02c7d38aab7a6d3477941c"
 metafile = true
 
 [[files]]
@@ -410,7 +410,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-deep-seas.pw.toml"
-hash = "2e66c6b8dfb44b6e011076265ffa7bbb334da429ab889af7e0e0e8558108b129"
+hash = "fa03515c7171b6b04ab2ab0c5c89cee6d2602fe550a17677ec03d0b183ecdeba"
 metafile = true
 
 [[files]]
@@ -580,7 +580,7 @@ metafile = true
 
 [[files]]
 file = "mods/farmers-delight.pw.toml"
-hash = "97347efd9e808841d72fe3599da8a11add8422e97f89ae1c85cdfc0acfa18f96"
+hash = "e0c0943a6a711cc6877a42961e7280bae20e38f0e52c1dfadca99861265b0e81"
 metafile = true
 
 [[files]]
@@ -685,7 +685,7 @@ metafile = true
 
 [[files]]
 file = "mods/journeymap.pw.toml"
-hash = "44220acd2c8e47d60804de0f538f7d9199305a420802201b2e93c9ce7386828f"
+hash = "e79d9389902bd676ac25fb37937426fd2612deb3d44f51bd9d674114c70bf954"
 metafile = true
 
 [[files]]
@@ -860,7 +860,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "90d85a64c76220e48595775dc736d62e25a1525f79202e56f688862e7d34c5fb"
+hash = "e654daa4fd477318e947ab15c921a27123f5350dff00ee2ee8b65e6af0ca7d88"
 metafile = true
 
 [[files]]
@@ -1055,7 +1055,7 @@ metafile = true
 
 [[files]]
 file = "mods/quark.pw.toml"
-hash = "2c1577c64d948f556eb46f00cd1a541559cfe4bb20906fde8c3edf10d28844d8"
+hash = "04d0324d14cf86460fe90d51037434396e2c9dd9625cf1b8385e91cc358c5db8"
 metafile = true
 
 [[files]]
@@ -1085,7 +1085,7 @@ metafile = true
 
 [[files]]
 file = "mods/sable-floaters.pw.toml"
-hash = "c42baf8cbdfb0017d85efd255fd1211541af33a6ef2fd0d63a7107ff51753109"
+hash = "ed7a04af3d84281b4e56bad2fa7b821e9d68700ca81e02a78558a0405884edb2"
 metafile = true
 
 [[files]]

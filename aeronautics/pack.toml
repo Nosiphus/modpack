@@ -1,12 +1,12 @@
 name = "Aeronautics Server Pack"
 author = "Nosiphus"
-version = "2026.12.29"
+version = "2026.12.31"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "f7fd1e80c9ef67d9eb2229b979490a9b52f156523fb74cf1da753aa7aa4da573"
+hash = "6bf9176c4f25f1d7e54d97ade39b1f9a8a2d525107e4b4e4188dba7332588c6d"
 
 [versions]
 minecraft = "1.21.1"
