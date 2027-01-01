@@ -630,7 +630,7 @@ hash = "121b93764159be6fb7dab523b29a844e2bb78400ce8c48f52135a097e9b0006e"
 
 [[files]]
 file = "mods/aces-spell-utils.pw.toml"
-hash = "903b4fe17928f9752b8b4b948ec0df22390d8b535310eae8c6843158f59db99d"
+hash = "f34889d6f52842d66c8a58c1e6bf12b84908d6bbe30d83f153f7d06b7cd05e52"
 metafile = true
 
 [[files]]
@@ -985,7 +985,7 @@ metafile = true
 
 [[files]]
 file = "mods/irons-lib.pw.toml"
-hash = "ee05b881c01a6b7595fb6724e1ac92f025330793cf26ef448d9258da88fedaf8"
+hash = "e674914a539a2b7715eab7a657ff6a71ea2e9e63370d3297b2348a3a403f08d7"
 metafile = true
 
 [[files]]
@@ -995,7 +995,7 @@ metafile = true
 
 [[files]]
 file = "mods/irons-spells-n-spellbooks.pw.toml"
-hash = "6fc643549abe0380da67467373bd458677319da8101f981cd5edbfc7955778b2"
+hash = "81622534669760310477af8e97eb8a015fec5f2dafa74a510e0420d636b0c4bd"
 metafile = true
 
 [[files]]

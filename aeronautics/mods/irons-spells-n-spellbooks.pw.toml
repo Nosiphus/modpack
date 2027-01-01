@@ -1,13 +1,13 @@
 name = "Iron's Spells 'n Spellbooks"
-filename = "irons_spellbooks-1.21.1-4.0.1.jar"
+filename = "irons_spellbooks-1.21.1-3.16.5.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/s4OWxYQQ/versions/GgiQ2iIL/irons_spellbooks-1.21.1-4.0.1.jar"
+url = "https://cdn.modrinth.com/data/s4OWxYQQ/versions/ZRR0xe46/irons_spellbooks-1.21.1-3.16.5.jar"
 hash-format = "sha512"
-hash = "f14225778b09e492531ffa61b98c9c37561e7cd3024a40699170ad8cddd13608ea55c80732418f6b9faf3a056031d960d2f5c43984af3848010e039f57a23f92"
+hash = "fc8eb198ee072765719ad520a45324ebc35df22b6323d689ae814a033953dd7ed378da713605fc698ac2962cead56f58f3bf5d0e1f0e86604c6fa429fdb7ffec"
 
 [update]
 [update.modrinth]
 mod-id = "s4OWxYQQ"
-version = "GgiQ2iIL"
+version = "ZRR0xe46"
